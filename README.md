@@ -1,5 +1,8 @@
 Gravity Manipulator
 
+•Scene Setup
+Assets > Assets > Scenes > SampleScene
+
 •Overview
 
 	A Gravity Manipulation Puzzle-Solving Project Inspired from gravity-based puzzle game Sky Beneath. 
